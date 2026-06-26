@@ -67,8 +67,8 @@ function removeVowels(sentence){
     }
     document.writeln(`Without vowels: ${result}`);
 }
-removeVowels("Hello Karachi"+"<br>");
-
+removeVowels("Hello Karachi");
+document.writeln("<br>");
 // Problem 7
 function countSuccessiveVowels(text){
     var count = 0;
